@@ -57,3 +57,7 @@ More detailed notes in Turkish are in [docs/gelistirme-notlari.md](docs/gelistir
 ## How it was built
 
 I designed this game and built it with AI assistance (Claude). I came up with the idea and the rules, chose the stained-glass look and decided what to change. The AI wrote much of the code.
+
+## Status
+
+This project is still being developed.
